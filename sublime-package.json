@@ -36,6 +36,11 @@
                       "description": "Whether or not to spawn a panel at the bottom, or a new tab.",
                       "type": "boolean"
                     },
+                    "showOutdatedToolchainNotification": {
+                      "markdownDescription": "Show a notification when a workspace uses a toolchain older than the minimum version supported by rust-analyzer.",
+                      "default": true,
+                      "type": "boolean"
+                    },
                     "runnables.extraEnv": {
                       "anyOf": [
                         {
