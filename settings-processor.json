@@ -49,6 +49,7 @@
                 "server.extraEnv",
                 "server.path",
                 "showDependenciesExplorer",
+                "showOutdatedToolchainNotification",
                 "showRequestFailedErrorNotification",
                 "showSyntaxTree",
                 "showUnlinkedFileNotification",
